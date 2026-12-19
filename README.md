@@ -1,6 +1,8 @@
 # Mapa de Flanaess
 
-Mapa interativo para RPG, em HTML, CSS e JavaScript puro. Para abrir, dê dois cliques em `index.html`.
+**[Abrir o mapa](https://yyred-dev.github.io/mapaRPG/)**
+
+Mapa interativo para RPG, em HTML, CSS e JavaScript puro. Para abrir no computador, sem internet, baixe o projeto e dê dois cliques em `index.html`.
 
 - Arraste para mover; use a roda do mouse, a pinça ou os botões para o zoom.
 - Passe o mouse numa peça para ver o nome e clique para ir até ela.
