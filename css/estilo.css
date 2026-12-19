@@ -1,0 +1,27 @@
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:#17110c;font-family:"Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif}
+#mesa{position:fixed;inset:0;overflow:hidden;cursor:grab;touch-action:none;user-select:none;
+  background:radial-gradient(ellipse at 50% 45%,#2b2320 0,#191413 55%,#0c0a0a 100%)}
+#mesa.arrastando{cursor:grabbing}
+#tampo{position:absolute;inset:0;pointer-events:none}
+#tampo>*{position:absolute;left:0;top:0;width:1175px;height:1175px;border-radius:50%;transform-origin:0 0}
+#tampo i{background:linear-gradient(90deg,#1d110a,#4a2e1a 35%,#54351f 50%,#3a2415 70%,#150c07)}
+#tampo i:first-child{box-shadow:0 30px 65px 30px #000c}
+#tampo b{background:url(../img/mesa.webp) center/100% 100%}
+#mapa,#sombras{position:absolute;left:0;top:0;transform-origin:0 0}
+#mapa{box-shadow:0 0 0 3px #2a1c10,26px 34px 60px 12px #000b}
+#mapa img{display:block;width:3040px;height:2136px;pointer-events:none}
+#pecas,#nuvens{position:absolute;inset:0;pointer-events:none}
+.peca{position:absolute;left:0;top:0;transform-origin:0 0;pointer-events:none}
+.peca img{display:block;width:280px;height:280px;transition:transform .18s ease-out;pointer-events:none}
+.peca button{position:absolute;left:36%;top:34%;width:28%;height:50%;padding:0;border:0;background:none;cursor:pointer;pointer-events:auto;border-radius:40%}
+.peca button:focus-visible{outline:4px solid #f4d58a}
+.peca.ativa img{transform:translateY(-12px)}
+.nuvem{position:absolute;left:0;top:0;transform-origin:0 0;width:720px;height:400px;pointer-events:none}
+.nsombra{position:absolute;left:0;top:0;width:720px;height:400px;filter:brightness(0);opacity:.2;pointer-events:none}
+#placa{position:absolute;left:0;top:0;padding:5px 14px 6px;background:#1c130c;color:#f3e3c0;border:1px solid #8a6a3c;border-radius:3px;font-size:17px;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .15s;box-shadow:0 4px 12px #0009}
+#placa.on{opacity:1}
+#zoom{position:absolute;right:18px;bottom:18px;display:grid;gap:6px}
+#zoom button{min-width:42px;height:42px;border:1px solid #8a6a3c;border-radius:4px;background:#1c130c;color:#f3e3c0;font:inherit;font-size:20px;cursor:pointer}
+#zoom button:hover{background:#3a2818}
+.peca.p button{left:37%;top:50%;width:26%;height:34%}
